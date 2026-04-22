@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', 'Segoe UI', 'Poppins', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(145deg, #fff5f0 0%, #ffece5 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.kewakebt-card {
+  max-width: 550px;
+  width: 100%;
+  background: rgba(255, 250, 245, 0.96);
+  backdrop-filter: blur(2px);
+  border-radius: 60px;
+  box-shadow: 0 30px 50px rgba(255, 160, 120, 0.2), 0 8px 20px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: all 0.25s ease;
+  border: 1px solid #fff3ea;
+}
+
+.page {
+  padding: 2rem 1.8rem 2rem;
+}
+
+.brand-name {
+  font-size: 3rem;
+  background: linear-gradient(135deg, #f8a67a, #f5c28e);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  display: inline-block;
+  margin-bottom: 0.3rem;
+}
+
+.welcome-text {
+  font-size: 1.9rem;
+  color: #da7a52;
+  margin-top: 0.3rem;
+}
+
+.cute-badge {
+  background: #ffede3;
+  border-radius: 100px;
+  display: inline-block;
+  padding: 6px 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bc6946;
+  margin: 12px 0 8px;
+}
+
+.sub-message {
+  color: #b87253;
+  margin: 1rem 0 1.8rem;
+  font-weight: 500;
+  border-left: 4px solid #ffcfb5;
+  padding-left: 14px;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1.8rem 0 1rem;
+}
+
+.cute-btn {
+  background: #fff7f2;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #bc6a46;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+  border: 1px solid #ffe0d2;
+}
+
+.cute-btn-primary {
+  background: #ffd6c2;
+  color: #7a4028;
+  border: none;
+  box-shadow: 0 6px 14px #ffcdb380;
+}
+
+.cute-btn-primary:hover {
+  background: #ffc4a8;
+  transform: translateY(-2px);
+}
+
+.cute-btn-outline {
+  background: #ffffffcc;
+  border: 1.5px solid #ffcdb3;
+  color: #c57652;
+}
+
+.cute-btn-outline:hover {
+  background: #fff3ea;
+  transform: scale(0.97);
+}
+
+.form-panel {
+  background: #fffaf7e6;
+  backdrop-filter: blur(4px);
+  border-radius: 40px;
+  padding: 1.6rem 1.5rem 1.8rem;
+  margin-top: 0.6rem;
+  border: 1px solid #ffe6db;
+}
+
+.input-field {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #bc6b48;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}
+
+input {
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: 50px;
+  border: 1.8px solid #ffe0d2;
+  background: white;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: 0.2s;
+  outline: none;
+  color: #472f22;
+}
+
+input:focus {
+  border-color: #ffb690;
+  box-shadow: 0 0 0 3px #ffd7c470;
+}
+
+.status-bubble {
+  background: #e9f4ec;
+  border-radius: 60px;
+  padding: 10px 18px;
+  text-align: center;
+  font-weight: 500;
+  color: #2f6b4a;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+.status-error {
+  background: #ffe6df;
+  color: #c94f28;
+}
+
+.toggle-link {
+  text-align: center;
+  margin-top: 1.4rem;
+  font-size: 0.8rem;
+  color: #bc785a;
+}
+
+.toggle-link a {
+  color: #e2865c;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.home-flash {
+  background: #ffefe5;
+  border-radius: 60px;
+  padding: 8px 20px;
+  font-weight: 500;
+  color: #c27d58;
+  margin-top: 20px;
+  text-align: center;
+  animation: softAppear 0.25s ease;
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 0.7rem;
+  color: #e0b69b;
+  padding-top: 1rem;
+}
+
+@keyframes softAppear {
+  0% { opacity: 0; transform: translateY(6px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 480px) {
+  .page { padding: 1.5rem; }
+  .brand-name { font-size: 2.4rem; }
+  .welcome-text { font-size: 1.5rem; }
+}
